@@ -36,4 +36,17 @@ public class GraphTest {
         assertFalse(graph.hasVertex(1));
         assertFalse(graph.hasEdge(2, 1));
     }
+    @Test
+    public void testHasEdge() {
+        Graph graph = new Graph();
+
+        graph.addVertex(1);
+        graph.addVertex(2);
+        graph.addVertex(3);
+
+        graph.addEdge(1, 2);
+
+        assertTrue(graph.hasEdge(1, 2));
+        assertFalse(graph.hasEdge(1, 3));
+    }
 }

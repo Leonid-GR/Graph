@@ -58,4 +58,13 @@ public class GraphTest {
 
         assertTrue(graph.hasVertex(1));
     }
+    @Test
+    public void testAddEdgeWithoutVertex() {
+        Graph graph = new Graph();
+
+        graph.addVertex(1);
+        graph.addEdge(1, 2);
+
+        assertFalse(graph.hasEdge(1, 2));
+    }
 }

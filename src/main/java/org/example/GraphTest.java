@@ -49,4 +49,13 @@ public class GraphTest {
         assertTrue(graph.hasEdge(1, 2));
         assertFalse(graph.hasEdge(1, 3));
     }
+    @Test
+    public void testAddDuplicateVertex() {
+        Graph graph = new Graph();
+
+        graph.addVertex(1);
+        graph.addVertex(1);
+
+        assertTrue(graph.hasVertex(1));
+    }
 }

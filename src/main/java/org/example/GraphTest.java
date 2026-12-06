@@ -23,4 +23,17 @@ public class GraphTest {
         assertTrue(graph.hasEdge(1, 2));
         assertTrue(graph.hasEdge(2, 1));
     }
+    @Test
+    public void testRemoveVertex() {
+        Graph graph = new Graph();
+
+        graph.addVertex(1);
+        graph.addVertex(2);
+        graph.addEdge(1, 2);
+
+        graph.removeVertex(1);
+
+        assertFalse(graph.hasVertex(1));
+        assertFalse(graph.hasEdge(2, 1));
+    }
 }
